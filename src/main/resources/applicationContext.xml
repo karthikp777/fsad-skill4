@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Course Bean -->
+    <bean id="course" class="com.klu.springcore_studentSkill4.Course">
+        <constructor-arg value="Spring Framework"/>
+        <constructor-arg value="6"/>
+    </bean>
+
+    <!-- Student Bean -->
+    <bean id="student" class="com.klu.springcore_studentSkill4.Student">
+
+        <!-- Constructor Injection -->
+        <constructor-arg value="1"/>
+        <constructor-arg value="karthik"/>
+        <constructor-arg value="2"/>
+
+        <!-- Setter Injection -->
+        <property name="course" ref="course"/>
+        <property name="email" value="karthik@klu"/>
+        <property name="phoneNumber" value="9866754637"/>
+
+    </bean>
+
+</beans>
